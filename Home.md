@@ -117,7 +117,7 @@ cd Downloads
 unzip VINSEval_v1.0.0_amd_x86_64.zip
 cd VINSEval_v1.0.0_amd_x86_64.zip
 chmod +x VINSEval_v1.0.0_amd_x86_64.x86_64
-rsync -avP VINSEval_v1.0.0_amd_x86_64.x86_64 VINSEval_v1.0.0_amd_x86_64_Data <$WS>/devel/lib/flightgoggles/*
+rsync -avP VINSEval_v1.0.0_amd_x86_64.x86_64 VINSEval_v1.0.0_amd_x86_64_Data LinuxPlayer_s.debug UnityPlayer.so UnityPlayer_s.debug <$WS>/devel/lib/flightgoggles/*
 ```
 3. Config and build your catkin workspace:
 
